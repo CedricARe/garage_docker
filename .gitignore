@@ -1,0 +1,10 @@
+# Dépendances
+node_modules/
+
+# Sécurité (Fichiers sensibles)
+backend/firebase-credentials.json
+backend/.env
+.env
+
+# Divers
+.DS_Store
